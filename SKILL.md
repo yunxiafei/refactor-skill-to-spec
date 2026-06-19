@@ -3,7 +3,7 @@ name: refactor-skill-to-spec
 slug: refactor-skill-to-spec
 displayName: "Skill Refactoring Assistant (Refactor Skill to Spec)"
 description: "Refactor an over-large or non-compliant Hermes skill into peer-matched format (8-15k SKILL.md + factored references/). Use when a skill's SKILL.md is over 20k characters, when a user says '按规范整理'/'标准化'/'提炼成 skill', or when content has grown organically and needs structure."
-version: 1.1.0
+version: 1.2.0
 author: Hermes Agent
 license: MIT
 tags: [skills, refactoring, authoring, conventions, hermes-agent]
@@ -346,6 +346,15 @@ If your new SKILL.md is 18k, it's not in peer range. Either factor more content 
 - [ ] `metadata.hermes.related_skills` updated
 - [ ] Validator script passes (see Workflow §6)
 - [ ] Total content (SKILL.md + references) ≈ original content (no info loss)
+
+## v1.2 Changelog (this version)
+
+**i18n:**
+- Converted `displayName` from Chinese to English
+- Bumped version 1.1.0 → 1.2.0
+
+**No behavior change:**
+- All workflow steps, structure, and content unchanged
 
 ## v1.1 Changelog (this version)
 
