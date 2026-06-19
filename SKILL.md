@@ -1,7 +1,7 @@
 ---
 name: refactor-skill-to-spec
 slug: refactor-skill-to-spec
-displayName: "Skill 重构规范化助手 (Refactor Skill to Spec)"
+displayName: "Skill Refactoring Assistant (Refactor Skill to Spec)"
 description: "Refactor an over-large or non-compliant Hermes skill into peer-matched format (8-15k SKILL.md + factored references/). Use when a skill's SKILL.md is over 20k characters, when a user says '按规范整理'/'标准化'/'提炼成 skill', or when content has grown organically and needs structure."
 version: 1.1.0
 author: Hermes Agent
